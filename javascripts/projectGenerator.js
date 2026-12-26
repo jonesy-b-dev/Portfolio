@@ -200,7 +200,7 @@ projects.push(new Project(
     "Notecross",
     "2025 - Present",
     "/images/ProjectNotecross/NotecrossImgTwo.png",
-    "During the first semester of my ICT study at Fontys I created a note taking application that can sync tasks between a Linux device and a Android device. I didn't build in the sync until way later but the project learned me a lot of CPP, networking, Android development ad thinking wel about designing software.",
+    "During the first semester of my ICT study at Fontys I created a note taking application that can sync tasks between a Linux device and a Android device. I didn't build in the sync until way later but the project learned me a lot of CPP, networking, Android development ad thinking well about designing software.",
     "It's one of my more advanced software projects that I kept working on for long after the school project ended.",
     "C++/Kotlin/Premake5/Git:Github",
     "/images/ProjectNotecross/NotecrossImgOne.png",
