@@ -1,0 +1,87 @@
+.career-timeline {
+	--accent: #5beaab;
+	--date-width: 12rem;
+	max-width: 60rem;
+}
+
+.career-timeline ol {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.career-timeline li {
+	position: relative;
+	display: grid;
+	grid-template-columns: var(--date-width) 1fr;
+}
+
+/* line */
+.career-timeline li::before {
+	content: "";
+	position: absolute;
+	top: 0;
+	bottom: 0;
+	left: var(--date-width);
+	width: 4px;
+	margin-left: -2px;
+	background: var(--accent);
+}
+
+/* dot */
+.career-timeline li::after {
+	content: "";
+	position: absolute;
+	top: 2rem;
+	left: var(--date-width);
+	box-sizing: border-box;
+	width: 20px;
+	height: 20px;
+	margin-left: -10px;
+	border: 4px solid var(--accent);
+	border-radius: 50%;
+	background: var(--accent);
+}
+
+.career-timeline time {
+	padding: 1.85rem 1.75rem 0 0;
+	text-align: right;
+	font-size: 0.9rem;
+	opacity: 0.65;
+}
+
+.career-timeline .details {
+	padding: 1.7rem 0 1.7rem 2.5rem;
+}
+
+.career-timeline h3 {
+	margin: 0 0 0.5rem;
+	font-size: 1.25rem;
+	font-weight: 600;
+}
+
+.career-timeline p {
+	margin: 0;
+	line-height: 1.6;
+}
+
+@media (max-width: 576px) {
+	.career-timeline {
+		--date-width: 10px;
+	}
+
+	.career-timeline li {
+		display: block;
+		padding-left: var(--date-width);
+	}
+
+	.career-timeline time {
+		display: block;
+		padding-left: 2rem;
+		text-align: left;
+	}
+
+	.career-timeline .details {
+		padding: 0.25rem 0 1.5rem 2rem;
+	}
+}
