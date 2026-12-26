@@ -20,14 +20,14 @@ async function loadPage() {
     // Get project base html
     const response = await fetch("/pages/projectPages/projectBase.html");
     const projectBase = (await response.text()).trim();
-    
+
     // Set all the data
     document.getElementById("mainContainer").innerHTML = projectBase;
     document.getElementById("nameYear").innerHTML = `${project.name} (${project.year})`;
     document.getElementById("imageOne").src = project.imageOne;
     document.getElementById("textOne").innerHTML = project.textOne;
     document.getElementById("textTwo").innerHTML = project.textTwo;
-    
+
     // Create list item for every tool
     var toolsString = "";
     const tools = project.tools.split("/").forEach(function(item){
@@ -45,7 +45,7 @@ var projects = [];
 // Appbooter
 projects.push(new Project(
     "projectAppBooter",
-    "AppBooter", 
+    "AppBooter",
     "2022",
     "/images/ProjectAppBooter/AppBooterImgOne.png",
     "AppBooter was a old side project of me. It’s mostly to test my skills and learn more about programming with C# and .NET forms. The main idea is to start a custom set of apps in bulk. You will have groups too so you can start different sets of apps. You can use it when you for example want to code and with one click you can start Visual Studio, GitHub etc. It never really got anywhere far but had a lot of fun making it and learned a lot about C# from it.",
@@ -58,7 +58,7 @@ projects.push(new Project(
 // CrescentOne
 projects.push(new Project(
     "projectCrescentOne",
-    "Internship CrescentOne", 
+    "Internship CrescentOne",
     "2022",
     "/images/ProjectCrescentOne/CrescentOneImgOne.png",
     "During the first 2 weeks I delved into several topics that are important within the company. These were topics such as REST APIs, the software they use, networking, and working with GitHub and Azure DevOps. After these 2 weeks, my old internship supervisor Ard put me on c1crm. C1crm is CrescentOne's integration technology between HubSpot, FreshDesk and CrescentOne's CRM database. Ard gave me assignments that I worked on for the rest of my internship. I delivered my work to CrescentOne on January 10 2024.",
@@ -71,7 +71,7 @@ projects.push(new Project(
 // GameDesign
 projects.push(new Project(
     "projectGameDesign",
-    "GameDesign", 
+    "GameDesign",
     "2022",
     "/images/ProjectGameDesign/GameDesignImgOne.png",
     `In the second year of my software development study I finished a game design course at school. We learned about the basics of general game design like the MDA model and formal elements. We also covered a bit of ludology. The lessons were mostly created by Jan Lamoen who is a professional in the industry. After half a year we made an exam and my game design document I is linked below. We had about 10h to think of a game, make a GDD and make a papaer prototype.
@@ -86,7 +86,7 @@ projects.push(new Project(
 // Grapple Game
 projects.push(new Project(
     "projectGrappleGame",
-    "GrappleGame", 
+    "GrappleGame",
     "2022",
     "/images/ProjectGrappleGame/GrappleGameImgOne.png",
     "The grapple game was a project from school in the first year. It’s a grapple demo made in Unity where I made a grapple system where you can grapple around in a map with a little parkour. I had fun making it and was happy with the end result. I learned a lot about Unity and C# and can use that knowledge for future projects.",
@@ -99,7 +99,7 @@ projects.push(new Project(
 // Mouse Game
 projects.push(new Project(
     "projectMouseGame",
-    "MouseGame", 
+    "MouseGame",
     "Sep 2024 - Oct 2025",
     "/images/ProjectMouseGame/MouseGameImgOne.png",
     "The Mouse Game was my final exam of my software developer study on SintLucas, and was also potentionally as an intake asignment for BUAS. It utilises the power of SFML to create the game, it game me the extra challange and motivation to make something good of this project. It game me the chance to learn how to make games without a game engine and learn a lot of C++. This project brought me a lot of knowlegde in all aspects of game development and general computer science.",
@@ -112,7 +112,7 @@ projects.push(new Project(
 // Ricoh
 projects.push(new Project(
     "projectRicoh",
-    "Internship Ricoh", 
+    "Internship Ricoh",
     "Jan 2025 - May 2025",
     "/images/ProjectRicoh/RicohImgOne.jpg",
     "During my internship at Ricoh Netherlands, I was part of the Solutions team, focusing on software development for internal tools. I mainly contributed to the SIS (Solution Information System), which manages customer information. I worked with C#, ASP.NET, and Git, and started by fixing errors in an ongoing system refactor. Over time, I implemented new features, including expanding the customer contact functionality. This experience helped me grow both technically and professionally, especially in writing clean, maintainable code and working independently within a development team.",
@@ -137,7 +137,7 @@ projects.push(new Project(
 
 // SCP Infinity
 projects.push(new Project(
-    "projectSCPInfinity", 
+    "projectSCPInfinity",
     "SCPInfinity",
     "2020 - 2022",
     "/images/ProjectSCPInfinity/SCPInfinityImgOne.png",
@@ -163,7 +163,7 @@ projects.push(new Project(
 
 // Stellar Engine
 projects.push(new Project(
-    "projectStellar", 
+    "projectStellar",
     "Stellar Engine",
     "2023 - 2024",
     "/images/ProjectStellar/StellarImgOne.png",
@@ -183,7 +183,7 @@ projects.push(new Project(
 
 // VPS
 projects.push(new Project(
-    "projectVPS", // ó doesnt work
+    "projectVPS",
     "Virtual Production Movie",
     "2022 -2023",
     "/images/ProjectVPS/VPSImgOne.png",
@@ -194,4 +194,16 @@ projects.push(new Project(
     `<iframe class="youtubeVideo" src="https://www.youtube.com/embed/QUf_So8vMIs?si=oyIo0kZCCz6sFDJk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>`
 ))
 
+// Notecross
+projects.push(new Project(
+    "projectNotecross",
+    "Notecross",
+    "2025 - Present",
+    "/images/ProjectNotecross/NotecrossImgTwo.png",
+    "During the first semester of my ICT study at Fontys I created a note taking application that can sync tasks between a Linux device and a Android device. I didn't build in the sync until way later but the project learned me a lot of CPP, networking, Android development ad thinking wel about designing software.",
+    "It's one of my more advanced software projects that I kept working on for long after the school project ended.",
+    "C++/Kotlin/Premake5/Git:Github",
+    "/images/ProjectNotecross/NotecrossImgOne.png",
+    ``
+))
 loadPage();
