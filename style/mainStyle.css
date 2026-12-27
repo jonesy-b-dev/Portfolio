@@ -52,6 +52,11 @@ body {
 	padding-right: 5%;
 }
 
+.aboutmeBtn {
+	margin-top: -47vh !important;
+	margin-bottom: 27vh;
+}
+
 .underScreen {
 	text-align: center;
 	margin-top: -10vh;
