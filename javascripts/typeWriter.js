@@ -1,5 +1,5 @@
 var i = 0;
-var txt = 'Hi, I’m Jonas de Bruin(2005), a Cyber Security Analyist, bass player of The Sticktails and music producer (Jonesy B) from Netherlands. I like to make desktop applications, and music!';
+var txt = 'Hi, I’m Jonas de Bruin(2005), a Cyber Security Analyist, programmer and bass player of The Sticktails and music producer (Jonesy B) from Netherlands. I like to make desktop applications, and music!';
 var speed = 4;
 
 window.onload = () => {
